@@ -1,6 +1,8 @@
 # Overview 
 
 # Values stored in EEPROM
+* Downlink period
+    * But should it really ??
 
 # Uplinks
 * Change downlink period
