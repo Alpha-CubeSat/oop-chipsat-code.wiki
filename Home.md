@@ -4,7 +4,7 @@
 
 # Uplinks
 * Change downlink period
-* Change uplink period
+    * By making this a large value, this meets the requirement to stop downlinking completely
 * No-op
 
 # Downlinks
