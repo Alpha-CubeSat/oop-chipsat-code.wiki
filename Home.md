@@ -4,7 +4,7 @@
 
 # Uplinks
 * Change downlink period
-* Change uplink listen period
+* Change uplink period
 * No-op
 
 # Downlinks
