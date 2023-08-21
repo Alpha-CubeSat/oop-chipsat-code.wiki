@@ -16,6 +16,7 @@
 
 # T&C Overview
 ![chipsat_commanding](https://github.com/Alpha-CubeSat/oop-chipsat-code/assets/23509343/580447cc-9b1e-4e48-9d89-40a728a03db0)
+
 * downlink period only resets upon successful downlink
 
 
