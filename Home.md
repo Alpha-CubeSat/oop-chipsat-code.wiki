@@ -19,6 +19,19 @@
 
 * downlink period only resets upon successful downlink
 
+# Programming
+[Programming an AVR ATmega328P with an Arduino.pdf](https://github.com/Alpha-CubeSat/oop-chipsat-code/files/12470511/Programming.an.AVR.ATmega328P.with.an.Arduino.pdf)
+
+Two arduinos- one for uploading code, another for print statements.
+
+File -> examples -> ArduinoISP -> pick ArduinoUno
+<img width="239" alt="image" src="https://github.com/Alpha-CubeSat/oop-chipsat-code/assets/23509343/bf1b41e5-5e75-4fc6-b43f-ab844b305035">
+* reset should go to pin 10
+
+## Upload code to ChipSat
+Arduino -> Programmer -> Arduino as ISP
+Sketch -> Upload using programmer
+
 
 
 
