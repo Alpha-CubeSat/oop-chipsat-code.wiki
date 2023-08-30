@@ -25,6 +25,7 @@
 Two arduinos- one for uploading code, another for print statements.
 
 File -> examples -> ArduinoISP -> pick ArduinoUno
+
 <img width="239" alt="image" src="https://github.com/Alpha-CubeSat/oop-chipsat-code/assets/23509343/bf1b41e5-5e75-4fc6-b43f-ab844b305035">
 * reset should go to pin 10
 
