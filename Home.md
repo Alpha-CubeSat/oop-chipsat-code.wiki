@@ -35,7 +35,9 @@ Arduino -> Programmer -> Arduino as ISP
 Sketch -> Upload using programmer
 
 Radio Monitor (state machine/ generating report) -> Jonathan
+
 Uploading Platformio code -> Cameron
+
 Ground Station auto-reply -> Sean
 
 
