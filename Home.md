@@ -36,15 +36,25 @@ File -> examples -> ArduinoISP -> pick ArduinoUno
 
 
 
-## Upload code to ChipSat
-Arduino -> Programmer -> Arduino as ISP
-Sketch -> Upload using programmer
+## Uploading Code to ChipSats
 
-Radio Monitor (state machine/ generating report) -> Jonathan
+#### 1. Configure the programmer
+1. Make sure "Tools > Programmer > Arduino as ISP" is checked
+2. Set the target board to Arduino Uno
+3. Load the program "Examples > 11.ArduinoISP > ArduinoISP"
+4. Upload this program to the Uno
 
-Uploading Platformio code -> Cameron
+### Using Arduino IDE
+#### 2. Configure the target
+1. Set the target board to "MiniCore > ATmega328"
+2. Ensure the variant is "328P / 328PA"
+3. Burn the bootloader onto the ChipSat from "Tools > Burn Bootloader"
+4. Upload ChipSat code using "Sketch > Upload Using Programmer"
 
-Ground Station auto-reply -> Sean
+### Using PlatformIO
+#### 2. Upload to target
+1. Upload using the "program_via_ArduinoISP" environment
+
 
 ## Helpful Links
 [Use Arduino as ISP to Burn Bootloader on AVR Microcontrollers](https://electropeak.com/learn/use-arduino-as-isp-to-burn-bootloader-on-avr-microcontrollers/)
