@@ -1,9 +1,5 @@
 # Overview 
 
-# Values stored in EEPROM
-* Downlink period
-    * But should it really ??
-
 # Uplinks
 * Change downlink period
     * By making this a large value, this meets the requirement to stop downlinking completely
@@ -25,16 +21,27 @@ Two arduinos- one for uploading code, another for print statements.
 
 File -> examples -> ArduinoISP -> pick ArduinoUno
 
-### SPI pins
+### SPI Programming (ChipSat -> Arduino)
 
-<img width="239" alt="image" src="https://github.com/Alpha-CubeSat/oop-chipsat-code/assets/23509343/bf1b41e5-5e75-4fc6-b43f-ab844b305035">
+Arduino 1
+* SCK -> Pin 13
+* MI(SO) -> Pin 12
+* MO(SI) -> Pin 11
+* RST -> Pin 10
+* VCC -> 5V
+* GND -> GND
 
-* reset should go to pin 10
+Arduino 2 (make sure to use same ground)
+* TX -> TX
+* RX -> RX
 
-### Serial pins
+### Serial Programming
 
-
-
+* TX -> TX
+* RX -> RX
+* RST -> reset
+* VCC -> 3.3V
+* GND -> GND
 
 ## Uploading Code to ChipSats
 
