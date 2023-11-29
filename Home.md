@@ -15,15 +15,13 @@
 
 * downlink period only resets upon successful downlink
 
-# Programming
-
-Two arduinos- one for uploading code, another for print statements.
+# Programming Wiring
 
 File -> examples -> ArduinoISP -> pick ArduinoUno
 
 ### SPI Programming (ChipSat -> Arduino)
 
-Arduino 1
+Arduino 1 (For uploading code)
 * SCK -> Pin 13
 * MI(SO) -> Pin 12
 * MO(SI) -> Pin 11
@@ -31,7 +29,7 @@ Arduino 1
 * VCC -> 5V
 * GND -> GND
 
-Arduino 2 (make sure to use same ground)
+Arduino 2 (For serial output, make sure to use same ground)
 * TX -> TX
 * RX -> RX
 
@@ -39,7 +37,7 @@ Arduino 2 (make sure to use same ground)
 
 * TX -> TX
 * RX -> RX
-* RST -> reset
+* RST -> RESET
 * VCC -> 3.3V
 * GND -> GND
 
