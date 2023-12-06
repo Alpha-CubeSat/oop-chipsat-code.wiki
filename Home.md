@@ -17,9 +17,9 @@
 
 # Programming Wiring
 
-File -> examples -> ArduinoISP -> pick ArduinoUno
+Wirings are from ChipSat -> Arduino
 
-### SPI Programming (ChipSat -> Arduino)
+### SPI Programming
 
 Arduino 1 (For uploading code)
 * SCK -> Pin 13
