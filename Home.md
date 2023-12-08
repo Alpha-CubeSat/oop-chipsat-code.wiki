@@ -51,12 +51,15 @@ Arduino 2 (For serial output, make sure to use same ground)
 
 ### Using Arduino IDE
 #### 2. Configure the target
-1. Set the target board to "MiniCore > ATmega328"
-2. Ensure the variant is "328P / 328PA"
-3. Burn the bootloader onto the ChipSat from "Tools > Burn Bootloader"
-4. Upload ChipSat code using "Sketch > Upload Using Programmer"
+1. Follow the instructions of step 3 of the tutorial [here](https://electropeak.com/learn/use-arduino-as-isp-to-burn-bootloader-on-avr-microcontrollers/#:~:text=18%20%E2%80%93%2022%20pF.-,Step%203%3A%20Adding%20the%20Target%20Microcontroller,-Now%2C%20the%20circuit) to add the MiniCore library to the Arduino IDE
+2. Set the target board to "MiniCore > ATmega328"
+3. Ensure the variant is "328P / 328PA"
+4. Burn the bootloader onto the ChipSat from "Tools > Burn Bootloader"
+5. Upload ChipSat code using "Sketch > Upload Using Programmer"
 
 ### Using PlatformIO
+Note that if this is your first time uploading code to the ChipSat, you must complete the Arduino IDE steps above before you can use PlatformIO.
+
 #### 2. Upload to target
 1. Upload using the "program_via_ArduinoISP" environment
 
