@@ -38,7 +38,7 @@ Arduino 2 (For serial output, make sure to use same ground)
 * TX -> TX
 * RX -> RX
 * RST -> RESET
-* VCC -> 3.3V
+* VCC -> 5V
 * GND -> GND
 
 ## Uploading Code to ChipSats
