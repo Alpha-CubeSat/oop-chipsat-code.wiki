@@ -1,6 +1,6 @@
 ## Packet Format
 
-| Index | Data          | Min     | Max    | Units           |
+| Byte #| Data          | Min     | Max    | Units           |
 |-------|---------------|---------|--------|-----------------|
 | 0-1   | GPS Latitude  | -9000   | 9000   | degrees.minutes |
 | 2-3   | GPS Longitude | -180000 | 180000 | degrees.minutes |
