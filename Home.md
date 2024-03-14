@@ -12,8 +12,3 @@
 ![chipsat_commanding](https://github.com/Alpha-CubeSat/oop-chipsat-code/assets/23509343/580447cc-9b1e-4e48-9d89-40a728a03db0)
 
 * downlink period only resets upon successful downlink
-
-## Common Problems
-_Problem:_ Failure to build; PlatformIO is throwing an error related to a ".sconsign311.tmp" file  
-_Solution:_ Delete the .pio folder and build again
-
