@@ -9,6 +9,5 @@
 * Downlinks are always the same length. If a sensor fails, those sensor values are 0.
 
 ## T&C Overview
-![chipsat_commanding](https://github.com/Alpha-CubeSat/oop-chipsat-code/assets/23509343/580447cc-9b1e-4e48-9d89-40a728a03db0)
 
-* downlink period only resets upon successful downlink
+![Radio State Machine](https://github.com/Alpha-CubeSat/oop-chipsat-code/assets/21164787/d78458df-9aa8-4032-8435-120c96587b6f)
