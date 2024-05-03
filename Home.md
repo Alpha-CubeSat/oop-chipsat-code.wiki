@@ -10,4 +10,5 @@
 
 ## T&C Overview
 
-![Radio State Machine](https://github.com/Alpha-CubeSat/oop-chipsat-code/assets/21164787/d78458df-9aa8-4032-8435-120c96587b6f)
+![Radio State Diagram](https://github.com/Alpha-CubeSat/oop-chipsat-code/assets/21164787/d78458df-9aa8-4032-8435-120c96587b6f)
+![GPS State Diagram](https://github.com/Alpha-CubeSat/oop-chipsat-code/assets/21164787/83a5ed83-5042-4c85-a569-d1f7b3375b91)
